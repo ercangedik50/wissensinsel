@@ -1,0 +1,54 @@
+:root {
+  --tiefsee: #0B3C49;
+  --petrol: #0F5C6E;
+  --sand: #F4E3C1;
+  --papier: #FBF4E4;
+  --koralle: #FF7A59;
+  --messing: #D9A441;
+  --tinte: #2B2118;
+}
+* { box-sizing: border-box; }
+html { background: var(--tiefsee); }
+body {
+  margin: 0;
+  font-family: "Avenir Next", Avenir, "Segoe UI", system-ui, sans-serif;
+  color: var(--tinte);
+  line-height: 1.6;
+  background:
+    repeating-linear-gradient(180deg, transparent 0 46px, rgba(255,255,255,.04) 46px 48px),
+    linear-gradient(180deg, var(--petrol), var(--tiefsee));
+  min-height: 100vh;
+  padding: 24px 16px 48px;
+}
+main {
+  max-width: 760px;
+  margin: 0 auto;
+  background: var(--papier);
+  border: 3px solid var(--tinte);
+  border-radius: 22px;
+  box-shadow: 6px 6px 0 var(--tinte);
+  padding: 28px clamp(18px, 5vw, 44px) 24px;
+}
+header { display: flex; align-items: center; gap: 16px; margin-bottom: 8px; }
+header img { width: 72px; height: 72px; border-radius: 18px; border: 2px solid var(--tinte); }
+.name { font-size: 1.7rem; font-weight: 800; color: var(--tinte); text-decoration: none; }
+.unterzeile { color: var(--petrol); font-weight: 600; }
+h1 { font-size: 1.9rem; line-height: 1.25; margin: 28px 0 8px; }
+h2 { font-size: 1.15rem; margin: 26px 0 6px; color: var(--petrol); }
+a { color: var(--petrol); font-weight: 600; }
+.leise { color: rgba(43,33,24,.6); font-size: .95rem; }
+.karte {
+  background: var(--sand);
+  border: 2px solid var(--tinte);
+  border-radius: 14px;
+  box-shadow: 3px 3px 0 var(--tinte);
+  padding: 14px 18px;
+  margin: 18px 0;
+}
+.inseln { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin: 14px 0; padding: 0; list-style: none; }
+.inseln li { background: #fff; border: 2px solid var(--tinte); border-radius: 12px; padding: 10px 12px; }
+.inseln li.bald { opacity: .55; border-style: dashed; }
+.inseln b { display: block; }
+details { border-top: 1px dashed rgba(43,33,24,.3); padding: 10px 0; }
+summary { font-weight: 700; cursor: pointer; }
+footer { margin-top: 32px; padding-top: 14px; border-top: 2px solid var(--tinte); display: flex; flex-wrap: wrap; gap: 18px; font-size: .95rem; }
